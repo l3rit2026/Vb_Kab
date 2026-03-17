@@ -23,6 +23,7 @@ Partial Class Form1
     <System.Diagnostics.DebuggerStepThrough()> _
     Private Sub InitializeComponent()
         Me.btnclick = New System.Windows.Forms.Button()
+        Me.Label1 = New System.Windows.Forms.Label()
         Me.SuspendLayout()
         '
         'btnclick
@@ -31,24 +32,42 @@ Partial Class Form1
         Me.btnclick.FlatAppearance.BorderSize = 0
         Me.btnclick.Font = New System.Drawing.Font("Microsoft Sans Serif", 15.75!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.btnclick.ForeColor = System.Drawing.SystemColors.ControlLightLight
-        Me.btnclick.Location = New System.Drawing.Point(109, 83)
+        Me.btnclick.Location = New System.Drawing.Point(164, 128)
+        Me.btnclick.Margin = New System.Windows.Forms.Padding(4, 5, 4, 5)
         Me.btnclick.Name = "btnclick"
-        Me.btnclick.Size = New System.Drawing.Size(168, 68)
+        Me.btnclick.Size = New System.Drawing.Size(252, 105)
         Me.btnclick.TabIndex = 0
         Me.btnclick.Text = "Click"
         Me.btnclick.UseVisualStyleBackColor = False
         '
+        'Label1
+        '
+        Me.Label1.AutoSize = True
+        Me.Label1.BackColor = System.Drawing.SystemColors.ButtonShadow
+        Me.Label1.Font = New System.Drawing.Font("Microsoft Sans Serif", 16.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.Label1.ForeColor = System.Drawing.SystemColors.MenuHighlight
+        Me.Label1.Location = New System.Drawing.Point(75, 50)
+        Me.Label1.Name = "Label1"
+        Me.Label1.Size = New System.Drawing.Size(473, 37)
+        Me.Label1.TabIndex = 1
+        Me.Label1.Text = "WELCOME DE JM_MALONGI"
+        '
         'Form1
         '
-        Me.AutoScaleDimensions = New System.Drawing.SizeF(6.0!, 13.0!)
+        Me.AutoScaleDimensions = New System.Drawing.SizeF(9.0!, 20.0!)
         Me.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font
-        Me.ClientSize = New System.Drawing.Size(410, 304)
+        Me.BackColor = System.Drawing.SystemColors.ButtonFace
+        Me.ClientSize = New System.Drawing.Size(615, 468)
+        Me.Controls.Add(Me.Label1)
         Me.Controls.Add(Me.btnclick)
+        Me.Margin = New System.Windows.Forms.Padding(4, 5, 4, 5)
         Me.Name = "Form1"
         Me.Text = "Form1"
         Me.ResumeLayout(False)
+        Me.PerformLayout()
 
     End Sub
     Friend WithEvents btnclick As System.Windows.Forms.Button
+    Friend WithEvents Label1 As System.Windows.Forms.Label
 
 End Class

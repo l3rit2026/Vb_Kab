@@ -8,3 +8,7 @@ C:\Users\DIEUMERCI\Desktop\GITHUB\Vb_Kab\vbkab\obj\Debug\vbkab.vbproj.GenerateRe
 C:\Users\DIEUMERCI\Desktop\GITHUB\Vb_Kab\vbkab\obj\Debug\vbkab.exe
 C:\Users\DIEUMERCI\Desktop\GITHUB\Vb_Kab\vbkab\obj\Debug\vbkab.xml
 C:\Users\DIEUMERCI\Desktop\GITHUB\Vb_Kab\vbkab\obj\Debug\vbkab.pdb
+D:\MES PROJECTS\GIT HUB\Vb_Kab\vbkab\bin\Debug\vbkab.exe.config
+D:\MES PROJECTS\GIT HUB\Vb_Kab\vbkab\obj\Debug\vbkab.exe
+D:\MES PROJECTS\GIT HUB\Vb_Kab\vbkab\obj\Debug\vbkab.xml
+D:\MES PROJECTS\GIT HUB\Vb_Kab\vbkab\obj\Debug\vbkab.pdb
